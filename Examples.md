@@ -1,4 +1,3 @@
-<head>
 <script language="JavaScript1.1">
 <!--
 
@@ -32,9 +31,7 @@ winslide.focus()
 
 //-->
 </script>
-</head>
 
-<body>
 <a href="javascript:gotoshow()"><img src="https://goo.gl/photos/mtRsLCxUx1Djg4jZ7" name="Benny Govaerts" border=0 width=300 height=375></a>
 <script>
 <!--
@@ -63,6 +60,3 @@ slideit()
 
 //-->
 </script>
-<p align="center"><font face="arial" size="-2">This free script provided by</font><br>
-<font face="arial, helvetica" size="-2"></font></p>
-</body>
