@@ -35,7 +35,7 @@ winslide.focus()
 </head>
 
 <body>
-<a href="javascript:gotoshow()"><img src="food1.jpg" name="slide" border=0 width=300 height=375></a>
+<a href="javascript:gotoshow()"><img src="https://goo.gl/photos/mtRsLCxUx1Djg4jZ7" name="Benny Govaerts" border=0 width=300 height=375></a>
 <script>
 <!--
 
