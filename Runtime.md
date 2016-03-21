@@ -3,7 +3,7 @@ Time trials have been run throughout the revisions of CubeSter and the data has 
 **Version 0.3: Blocks, Equation = 0.0000876978x + 0.02501**
 <table>
     <tr>
-        <td><strong>Block/Point Count</strong></td>
+        <td><strong>Block Count</strong></td>
         <td><strong>Time (s)</strong></td>
     </tr>
     <tr><td>81</td>
@@ -25,7 +25,7 @@ Time trials have been run throughout the revisions of CubeSter and the data has 
 **Version 0.3: Plane, Equation = 0.000017753x + 0.04201**
 <table>
     <tr>
-        <td><strong>Block/Point Count</strong></td>
+        <td><strong>Point Count</strong></td>
         <td><strong>Time (s)</strong></td>
     </tr>
     <tr><td>81</td>
