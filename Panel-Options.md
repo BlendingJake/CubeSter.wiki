@@ -7,7 +7,7 @@
 * **Mesh Type**; determines whether the object is made up of many blocks, or of a single plane
 * **Material**
     1. **Vertex Colors**; the colors at each point used for each block is directly used for the materials
-    2. **UV Map**; the object uses UV maps to color each point
+    2. **Image**; the object uses an image to color each point
 * **Use Original Image Colors?**; determines whether or not a separate images are used for generating the image and coloring the image
     1. **Image To Use For Colors**; use this image to color mesh instead of **Image To Convert**
     2. **Load Color Image**; load a new image to use for **Image To Use For Colors**
