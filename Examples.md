@@ -64,6 +64,5 @@ slideit()
 //-->
 </script>
 <p align="center"><font face="arial" size="-2">This free script provided by</font><br>
-<font face="arial, helvetica" size="-2"><a href="http://javascriptkit.com">JavaScript
-Kit</a></font></p>
+<font face="arial, helvetica" size="-2"></font></p>
 </body>
