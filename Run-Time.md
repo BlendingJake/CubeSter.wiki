@@ -1,6 +1,6 @@
 Time trials have been run throughout the revisions of CubeSter and the data has been complied to give an approximate run time for the code. This time is then displayed in the panel so that the user has an idea how long Blender might go unresponsive for. Below is the current data for the latest version.
 
-**Version 0.3: Blocks, Equation = 0.0000876978x + 0.02501**
+**Version 0.4: Blocks, Equation = 0.0000876978x + 0.02501**
 <table>
     <tr>
         <td><strong>Block Count</strong></td>
@@ -22,7 +22,7 @@ Time trials have been run throughout the revisions of CubeSter and the data has 
         <td>25.597952</td>
     </tr>
 </table>
-**Version 0.3: Plane, Equation = 0.000017753x + 0.04201**
+**Version 0.4: Plane, Equation = 0.000017753x + 0.04201**
 <table>
     <tr>
         <td><strong>Point Count</strong></td>
