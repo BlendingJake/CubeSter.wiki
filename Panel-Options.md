@@ -42,6 +42,6 @@
 
 * **Material**; either vertex colors or use an image for block colors
     1. If image, then same options as creating from image
-* **Image To Use For Colors**; select loaded image
-* **Load Color Image**; load image into Blender 
+* **Image To Use For Colors**; use this image to color mesh instead of **Image To Convert**
+* **Load Color Image**; load a new image to use for **Image To Use For Colors**
     
