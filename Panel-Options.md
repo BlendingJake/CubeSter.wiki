@@ -6,6 +6,7 @@
 * **Load Image**; if the image you want to use isn't currently loaded, then load it through this
 
 **-If Image Sequence-**
+
     1. **Max Number Of Image**; up to this number of images will be used in the animation
     2. **Image Step**; the size of step the program will take when using images, etc. 1 = use every image, 2 = use every other
     3. **Frame Step Size**; the size of step the program will take when inserting key frames, etc. 1 = image every frame, 2 = image every two frames
