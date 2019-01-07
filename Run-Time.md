@@ -22,6 +22,7 @@ Time trials have been run throughout the revisions of CubeSter and the data has 
         <td>25.597952</td>
     </tr>
 </table>
+
 **Version 0.5: Plane**
 <table>
     <tr>
@@ -44,6 +45,7 @@ Time trials have been run throughout the revisions of CubeSter and the data has 
         <td>5.216997</td>
     </tr>
 </table>
+
 **Version 0.5: Blocks-Image Sequence**
 <table>
     <tr>
@@ -68,6 +70,7 @@ Time trials have been run throughout the revisions of CubeSter and the data has 
         <td>10.68</td>
     </tr>
 </table>
+
 **Version 0.5: Blocks-Audio**
 <table>
     <tr>
